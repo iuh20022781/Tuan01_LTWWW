@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- Bài 2 -->
+    <servlet>
+        <servlet-name>helloServlet</servlet-name>
+        <servlet-class>iuh.fit.se.HelloServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>helloServlet</servlet-name>
+        <url-pattern>/bai2</url-pattern>
+    </servlet-mapping>
+
+    <!-- Bài 3 -->
+    <servlet>
+        <servlet-name>jsonServlet</servlet-name>
+        <servlet-class>iuh.fit.se.JsonServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>jsonServlet</servlet-name>
+        <url-pattern>/bai3</url-pattern>
+    </servlet-mapping>
+
+    <!-- Bài 4 -->
+    <servlet>
+        <servlet-name>paramServlet</servlet-name>
+        <servlet-class>iuh.fit.se.ParamServlet</servlet-class>
+        <init-param>
+            <param-name>username</param-name>
+            <param-value>u002</param-value>
+        </init-param>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>paramServlet</servlet-name>
+        <url-pattern>/bai4</url-pattern>
+    </servlet-mapping>
+
+    <context-param>
+        <param-name>appTitle</param-name>
+        <param-value>Demo Servlet IUH</param-value>
+    </context-param>
+
+    <!-- Bài 5 -->
+    <servlet>
+        <servlet-name>registerServlet</servlet-name>
+        <servlet-class>iuh.fit.se.RegisterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>registerServlet</servlet-name>
+        <url-pattern>/bai5</url-pattern>
+    </servlet-mapping>
+</web-app>

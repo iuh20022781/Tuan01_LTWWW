@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Register</title>
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/form.css">
+</head>
+<body>
+<main class="container">
+    <h2 class="h-title">Register</h2>
+
+    <form class="form" action="bai5" method="post" accept-charset="UTF-8">
+        <div class="form-row">
+            <label class="label" for="name">Name</label>
+            <input class="input" id="name" name="name" type="text" required>
+        </div>
+
+        <div class="form-row">
+            <label class="label" for="username">Username</label>
+            <input class="input" id="username" name="username" type="text" required>
+        </div>
+
+        <div class="form-row">
+            <label class="label" for="email">Email</label>
+            <input class="input" id="email" name="email" type="email" required>
+        </div>
+
+        <div class="form-row">
+            <label class="label" for="password">Password</label>
+            <input class="input" id="password" name="password" type="password" required>
+        </div>
+
+        <div class="form-row">
+            <label class="label" for="facebook">Facebook</label>
+            <input class="input" id="facebook" name="facebook" type="url" placeholder="https://facebook.com/username">
+        </div>
+
+        <div class="form-row">
+            <label class="label" for="bio">Short Bio</label>
+            <textarea class="textarea" id="bio" name="bio"></textarea>
+        </div>
+
+        <div class="actions mt-16">
+            <button class="btn btn-primary" type="submit">Submit</button>
+            <a class="btn" href="index.jsp">Về trang chủ</a>
+        </div>
+    </form>
+</main>
+</body>
+</html>
